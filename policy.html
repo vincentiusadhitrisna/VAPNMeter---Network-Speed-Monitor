@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VAPNMeter Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f4efe7;
+      --panel: rgba(255, 252, 247, 0.9);
+      --text: #1f1a17;
+      --muted: #6b5f57;
+      --accent: #b85c38;
+      --border: rgba(31, 26, 23, 0.1);
+      --shadow: 0 24px 60px rgba(69, 44, 28, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(184, 92, 56, 0.16), transparent 32%),
+        radial-gradient(circle at bottom right, rgba(80, 124, 111, 0.18), transparent 28%),
+        linear-gradient(180deg, #f9f5ef 0%, var(--bg) 100%);
+      min-height: 100vh;
+    }
+
+    .page {
+      width: min(860px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: 40px 28px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+    }
+
+    .updated {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    section {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.3rem;
+    }
+
+    p {
+      margin: 0 0 14px;
+      line-height: 1.7;
+      font-size: 1.02rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin: 0 0 10px;
+      line-height: 1.65;
+    }
+
+    .contact {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .contact:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        margin: 20px auto;
+        padding: 28px 20px;
+        border-radius: 20px;
+      }
+
+      section {
+        margin-top: 24px;
+        padding-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">Privacy Policy</p>
+    <h1>VAPNMeter</h1>
+    <p class="updated">Last updated: March 2026</p>
+
+    <section>
+      <h2>Overview</h2>
+      <p>VAPNMeter ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how the app handles information when you use it.</p>
+    </section>
+
+    <section>
+      <h2>Information Collection</h2>
+      <p>VAPNMeter does not collect, store, or transmit any personal information.</p>
+      <ul>
+        <li>All monitoring features operate locally on your device.</li>
+        <li>The app does not require user accounts and does not collect personal identifiers.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Network Monitoring</h2>
+      <p>VAPNMeter reads network statistics provided by the Android operating system in order to display:</p>
+      <ul>
+        <li>download and upload speed</li>
+        <li>network latency (ping)</li>
+        <li>packet loss</li>
+        <li>data usage (WiFi and mobile data)</li>
+      </ul>
+      <p>These values are processed only on your device and are never transmitted externally.</p>
+    </section>
+
+    <section>
+      <h2>Permissions Used</h2>
+      <p>VAPNMeter may request the following permissions:</p>
+      <ul>
+        <li><strong>INTERNET</strong><br>Used to perform network ping checks and measure latency.</li>
+        <li><strong>PACKAGE_USAGE_STATS (Usage Access)</strong><br>Used to read network usage statistics from the Android system for displaying mobile and WiFi data usage.</li>
+        <li><strong>FOREGROUND_SERVICE / NOTIFICATIONS</strong><br>Used to display real-time network information while the app runs in the background.</li>
+        <li><strong>RECEIVE_BOOT_COMPLETED</strong><br>Used to optionally restart monitoring automatically after device reboot if the user enables this feature.</li>
+      </ul>
+      <p>These permissions are used solely for the core functionality of the app.</p>
+    </section>
+
+    <section>
+      <h2>Data Storage</h2>
+      <p>VAPNMeter stores only local configuration settings on your device, such as:</p>
+      <ul>
+        <li>ping host</li>
+        <li>monitoring preferences</li>
+        <li>update interval settings</li>
+      </ul>
+      <p>This information never leaves your device.</p>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+      <p>VAPNMeter does not use third-party analytics, advertising services, or tracking libraries.</p>
+      <p>No user data is shared with external services.</p>
+    </section>
+
+    <section>
+      <h2>Security</h2>
+      <p>Because VAPNMeter does not transmit or store personal data externally, there is minimal risk of data exposure.</p>
+      <p>All monitoring operations are performed locally on the device.</p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>VAPNMeter does not knowingly collect personal information from children.</p>
+      <p>The app is safe for general audiences.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy occasionally. Any changes will be reflected by updating the "Last updated" date at the top of this document.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>If you have any questions about this Privacy Policy, you may contact us at:</p>
+      <a class="contact" href="mailto:v_a_p_n@yahoo.com">v_a_p_n@yahoo.com</a>
+    </section>
+  </main>
+</body>
+</html>
